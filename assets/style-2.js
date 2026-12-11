@@ -1,20 +1,20 @@
 // Initialize font properties
 const fontname = "Ubuntu";
-const fontweights = [300, 400];
+const fontweights = [300, 400, 500];
 
 // Color properties
 const basecolor = "#a8b2d1";
 const accentcolor = "#64ffda";
-const highlightcolor = "#a8b2d1";
+const highlightcolor = accentcolor;
 
 // const basecolor = "#888";
 // const accentcolor = "#222";
 // const highlight = "#111";
 
 // Body properties
-const bodyfontweight = 300;
+const bodyfontweight = 400;
 const bodyfontsize = "12pt";
-const backgroundcolor = "#000000ff";
+const backgroundcolor = "#0a192f";
 
 // Link properties
 const acolor = accentcolor;
@@ -32,16 +32,16 @@ const menudecoration = "none";
 // const menuhoverdecoration = "none"; //none, underline, overline, dotted, color (https://www.w3schools.com/cssref/pr_text_text-decoration.asp)
 
 // Header properties
-const headercolor = accentcolor;
+const headercolor = "#ccd6f6";
 const headerfontsize = "18pt";
 const headerdecoration = "none";
 const namecolor = highlightcolor;
 const namefontsize = "23pt";
 
 // Publication properties
-const ptitlecolor = accentcolor;
+const ptitlecolor = "#e6f1ff";
 const ptitlefontsize = bodyfontsize;
-const ptitleweight = bodyfontweight;
+const ptitleweight = 500;
 const ptitledecoration = "none";
 const ptitlestyle = "normal";
 
@@ -95,6 +95,14 @@ $("a").css("text-decoration", adecoration);
 $(".menulink").css("color", menucolor);
 $(".menulink").css("font-size", menufontsize);
 $(".menulink").css("text-decoration", menudecoration);
+$(".menulink").hover(
+  function () {
+    $(this).css("color", accentcolor);
+  },
+  function () {
+    $(this).css("color", menucolor);
+  }
+);
 
 $(".header").css("color", headercolor);
 $(".header").css("font-size", headerfontsize);

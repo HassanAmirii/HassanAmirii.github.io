@@ -21,7 +21,33 @@ a:hover {
 
 .tag {
   padding-right: 2px;
-  color: aquamarine;
+  color: #64ffda;
+}
+
+body {
+  line-height: 1.7;
+}
+
+.name {
+  margin-bottom: 0.75rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+}
+
+.header {
+  font-weight: 600;
+  letter-spacing: 0.04em;
+}
+
+.menulink {
+  display: inline-block;
+  padding: 0.1rem 0.25rem;
+  border-radius: 4px;
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.menulink:hover {
+  background-color: #112240;
 }
 
 .confshort {
@@ -34,11 +60,13 @@ a:hover {
 }
 
 .paper {
-  border-left: 1px solid #ddd;
+  padding: 0.75rem 1rem;
+  border-left: 2px solid #233554;
+  background-color: transparent;
 }
 
-.menulink:hover {
-  color: #111;
+.fixed-posi {
+  padding: 0;
 }
 
 .profilepic {
