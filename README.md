@@ -1,4 +1,4 @@
-# hassanamirii.github.io
+# hassan2bit.github.io
 
 Hassan Amiri's portfolio, projects, blog and open-source contributions.
 Plain Jekyll — GitHub Pages builds and deploys it automatically on push.
@@ -39,7 +39,7 @@ Verified entries live in `_data/contributions.yml`, each labelled by kind
 (`merged_pr`, `direct_commit`, `closed_pr`). Add new verified work there.
 
 The page also checks the GitHub API in the visitor's browser
-(`assets/js/open-source.js`) for merged PRs by `HassanAmirii` in other
+(`assets/js/open-source.js`) for merged PRs by `hassan2bit` in other
 people's repos and adds any that aren't listed yet, so new merged work
 appears without a rebuild. If the API is unreachable or rate-limited, the
 static verified list is shown unchanged.

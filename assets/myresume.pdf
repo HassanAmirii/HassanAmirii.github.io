@@ -32,7 +32,7 @@ endobj
 endobj
 6 0 obj
 <<
-/Author (Hassan Amiri) /CreationDate (D:20261223134459+01'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261223134459+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Hassan Amiri) /CreationDate (D:20261223141430+01'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261223141430+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Hassan Amiri - Backend Engineer) /Trapped /False
 >>
 endobj
@@ -43,7 +43,7 @@ endobj
 endobj
 8 0 obj
 <<
-/Length 5648
+/Length 5642
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -67,7 +67,7 @@ Q
 q
 1 0 0 1 51.35433 746.2047 cm
 q
-BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf .294118 .333333 .298039 rg (hassanamiri.ai@gmail.com  ) Tj (\267) Tj (  github.com/HassanAmirii  ) Tj (\267) Tj (  hassanamirii.github.io  ) Tj (\267) Tj (  x.com/hassan2bit  ) Tj (\267) Tj (  Kwara State, Nigeria) Tj T* ET
+BT 1 0 0 1 0 2.4 Tm 11 TL /F1 8.6 Tf .294118 .333333 .298039 rg (hassanamiri.ai@gmail.com  ) Tj (\267) Tj (  github.com/hassan2bit  ) Tj (\267) Tj (  hassan2bit.github.io  ) Tj (\267) Tj (  x.com/hassan2bit  ) Tj (\267) Tj (  Kwara State, Nigeria) Tj T* ET
 Q
 Q
 q
@@ -119,7 +119,7 @@ Q
 q
 1 0 0 1 51.35433 559.6047 cm
 q
-BT 1 0 0 1 0 15.5 Tm 12.4 TL /F2 9.3 Tf .101961 .113725 .101961 rg (kora) Tj /F1 9.3 Tf ( \227 github.com/HassanAmirii/kora \(in progress\). A small programming language and compiler built from scratch in) Tj T* (Go \227 lexer, parser and AST, working towards execution \227 to learn how source code becomes a running program.) Tj T* ET
+BT 1 0 0 1 0 15.5 Tm 12.4 TL /F2 9.3 Tf .101961 .113725 .101961 rg (kora) Tj /F1 9.3 Tf ( \227 github.com/hassan2bit/kora \(in progress\). A small programming language and compiler built from scratch in Go) Tj T* (\227 lexer, parser and AST, working towards execution \227 to learn how source code becomes a running program.) Tj T* ET
 Q
 Q
 q
@@ -238,7 +238,7 @@ xref
 trailer
 <<
 /ID 
-[<8ff9df6f5ea6b691a7f9ab540ed571a5><8ff9df6f5ea6b691a7f9ab540ed571a5>]
+[<3f65f8ed578b3518ae56f942fe03277f><3f65f8ed578b3518ae56f942fe03277f>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 6 0 R
@@ -246,5 +246,5 @@ trailer
 /Size 9
 >>
 startxref
-6647
+6641
 %%EOF

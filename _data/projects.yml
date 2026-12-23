@@ -21,7 +21,7 @@
   tech: [Go, lexer, parser, AST, interpreter]
   links:
     - label: code
-      url: https://github.com/HassanAmirii/kora
+      url: https://github.com/hassan2bit/kora
 
 - name: voicebox_api
   description: >-
@@ -30,7 +30,7 @@
   tech: [Node.js, Express, MongoDB]
   links:
     - label: code
-      url: https://github.com/HassanAmirii/voicebox_api
+      url: https://github.com/hassan2bit/voicebox_api
 
 - name: caching_proxy
   description: >-
@@ -39,7 +39,7 @@
   tech: [JavaScript, CLI, HTTP caching]
   links:
     - label: code
-      url: https://github.com/HassanAmirii/caching_proxy
+      url: https://github.com/hassan2bit/caching_proxy
 
 - name: url shortener api
   description: >-
@@ -49,7 +49,7 @@
   tech: [Node.js, Express, MongoDB, Mongoose]
   links:
     - label: code
-      url: https://github.com/HassanAmirii/url-shortner
+      url: https://github.com/hassan2bit/url-shortner
 
 - name: github user cli
   description: >-
@@ -58,7 +58,7 @@
   tech: [Node.js, GitHub API, minimist]
   links:
     - label: code
-      url: https://github.com/HassanAmirii/get-github-user-activity-
+      url: https://github.com/hassan2bit/get-github-user-activity-
 
 - name: youtube clone
   description: >-
@@ -67,7 +67,7 @@
   tech: [HTML, CSS]
   links:
     - label: code
-      url: https://github.com/HassanAmirii/Youtube-clone-
+      url: https://github.com/hassan2bit/Youtube-clone-
 
 - name: devlg
   status: published on npm
@@ -78,6 +78,6 @@
   tech: [Node.js, CLI, npm]
   links:
     - label: code
-      url: https://github.com/HassanAmirii/devlog-cli
+      url: https://github.com/hassan2bit/devlog-cli
     - label: npm
       url: https://www.npmjs.com/package/@hassan2bit/devlg

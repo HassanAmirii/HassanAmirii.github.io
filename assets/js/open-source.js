@@ -2,7 +2,7 @@
 //
 // The page already renders verified contributions from
 // _data/contributions.yml. This script asks the GitHub API for merged PRs
-// authored by HassanAmirii in other people's repositories and adds any that
+// authored by hassan2bit in other people's repositories and adds any that
 // are not already listed, so new merged work shows up without a site rebuild.
 // If the request fails or is rate-limited, the static list stays as-is.
 (function () {
@@ -13,7 +13,7 @@
   var note = document.getElementById("live-note");
   if (!list || !window.fetch) return;
 
-  var query = "author:HassanAmirii type:pr is:merged -user:HassanAmirii";
+  var query = "author:hassan2bit type:pr is:merged -user:hassan2bit";
   var url =
     "https://api.github.com/search/issues?q=" +
     encodeURIComponent(query) +
