@@ -68,3 +68,16 @@
   links:
     - label: code
       url: https://github.com/HassanAmirii/Youtube-clone-
+
+- name: devlg
+  status: published on npm
+  description: >-
+    A minimal CLI to log what you build, fix, learn and figure out, straight
+    into your devlog site from anywhere on your machine. Published as
+    @hassan2bit/devlg.
+  tech: [Node.js, CLI, npm]
+  links:
+    - label: code
+      url: https://github.com/HassanAmirii/devlog-cli
+    - label: npm
+      url: https://www.npmjs.com/package/@hassan2bit/devlg

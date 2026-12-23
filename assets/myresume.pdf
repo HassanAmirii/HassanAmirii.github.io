@@ -32,7 +32,7 @@ endobj
 endobj
 6 0 obj
 <<
-/Author (Hassan Amiri) /CreationDate (D:20261223134436+01'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261223134436+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+/Author (Hassan Amiri) /CreationDate (D:20261223134459+01'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261223134459+01'00') /Producer (ReportLab PDF Library - \(opensource\)) 
   /Subject (\(unspecified\)) /Title (Hassan Amiri - Backend Engineer) /Trapped /False
 >>
 endobj
@@ -43,7 +43,7 @@ endobj
 endobj
 8 0 obj
 <<
-/Length 5188
+/Length 5648
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -130,79 +130,92 @@ BT 1 0 0 1 0 2.1 Tm /F1 8.4 Tf 10.5 TL (Go) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 505.9047 cm
+1 0 0 1 51.35433 518.3047 cm
+q
+BT 1 0 0 1 0 15.5 Tm 12.4 TL /F2 9.3 Tf .101961 .113725 .101961 rg (devlg) Tj /F1 9.3 Tf ( \227 npmjs.com/package/@hassan2bit/devlg. A minimal CLI to log what you build, fix, learn and figure out, straight) Tj T* (into a devlog site from anywhere on your machine. Published on npm.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 506.8047 cm
+q
+.294118 .333333 .298039 rg
+BT 1 0 0 1 0 2.1 Tm /F1 8.4 Tf 10.5 TL (Node.js \267 CLI) Tj T* ET
+Q
+Q
+q
+1 0 0 1 51.35433 464.6047 cm
 q
 BT 1 0 0 1 0 27.9 Tm 12.4 TL /F2 9.3 Tf .101961 .113725 .101961 rg (voicebox_api / caching_proxy / url-shortner / github user cli) Tj /F1 9.3 Tf ( \227 anonymous incident-report backend with admin) Tj T* (moderation \(Express + MongoDB\); a CLI caching proxy serving repeat requests from cache; a URL shortener API with) Tj T* (unique short codes, redirects and access tracking; and a CLI summarising any GitHub user's recent activity.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 483.9047 cm
+1 0 0 1 51.35433 442.6047 cm
 q
 .180392 .490196 .27451 rg
 BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (OPEN SOURCE) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 455.7047 cm
+1 0 0 1 51.35433 414.4047 cm
 q
 BT 1 0 0 1 0 15.9 Tm 12.6 TL /F1 9.3 Tf .101961 .113725 .101961 rg (wespreadjam/jam-discord-bot: 2 merged PRs, including the ) Tj /F2 9.3 Tf (/joined) Tj /F1 9.3 Tf ( slash command \(Feb 2026\).  ) Tj T* (Atinuda-Labs/IdeaBox_Back-end: backend contributions including environment-based CORS configuration \(Mar 2026\).) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 433.7047 cm
+1 0 0 1 51.35433 392.4047 cm
 q
 .180392 .490196 .27451 rg
 BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (EXPERIENCE) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 418.3047 cm
+1 0 0 1 51.35433 377.0047 cm
 q
 BT 1 0 0 1 0 3.1 Tm 12.4 TL /F2 9.3 Tf .101961 .113725 .101961 rg (Software Directorate, KWASU) Tj /F1 9.3 Tf ( \227 member, working to improve tech culture in the Computer Science department.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 404.9047 cm
+1 0 0 1 51.35433 363.6047 cm
 q
 BT 1 0 0 1 0 3.1 Tm 12.4 TL /F2 9.3 Tf .101961 .113725 .101961 rg (Computer Teacher, Imbash) Tj /F1 9.3 Tf ( \227 2024\2262025.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 382.9047 cm
+1 0 0 1 51.35433 341.6047 cm
 q
 .180392 .490196 .27451 rg
 BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (EDUCATION) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 367.3047 cm
+1 0 0 1 51.35433 326.0047 cm
 q
 BT 1 0 0 1 0 3.3 Tm 12.6 TL /F2 9.3 Tf .101961 .113725 .101961 rg (B.Sc. Computer Science, Kwara State University \(KWASU\)) Tj /F1 9.3 Tf ( \227 200 level, CGPA 4.7/5.0 \(first class\).) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 345.3047 cm
+1 0 0 1 51.35433 304.0047 cm
 q
 .180392 .490196 .27451 rg
 BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (SKILLS) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 317.1047 cm
+1 0 0 1 51.35433 275.8047 cm
 q
 .101961 .113725 .101961 rg
 BT 1 0 0 1 0 15.9 Tm /F1 9.3 Tf 12.6 TL (Node.js \267 Express \267 TypeScript \267 JavaScript \267 Go \(building\) \267 MongoDB \267 Prisma/SQLite \267 REST APIs \267 JWT auth \267) Tj T* (Git/GitHub \267 React) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 295.1047 cm
+1 0 0 1 51.35433 253.8047 cm
 q
 .180392 .490196 .27451 rg
 BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (INTERESTS) Tj T* ET
 Q
 Q
 q
-1 0 0 1 51.35433 279.5047 cm
+1 0 0 1 51.35433 238.2047 cm
 q
 .101961 .113725 .101961 rg
 BT 1 0 0 1 0 3.3 Tm /F1 9.3 Tf 12.6 TL (Chess \(1600+ Elo\), building in public, backend systems and compilers.) Tj T* ET
@@ -225,7 +238,7 @@ xref
 trailer
 <<
 /ID 
-[<ee21b07c26a99b11592f31696df06737><ee21b07c26a99b11592f31696df06737>]
+[<8ff9df6f5ea6b691a7f9ab540ed571a5><8ff9df6f5ea6b691a7f9ab540ed571a5>]
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 6 0 R
@@ -233,5 +246,5 @@ trailer
 /Size 9
 >>
 startxref
-6187
+6647
 %%EOF
