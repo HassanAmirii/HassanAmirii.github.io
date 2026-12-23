@@ -1,0 +1,62 @@
+---
+layout: default
+title: open source
+description: Open-source contributions by Hassan Amiri — merged pull requests, direct commits, and closed PRs, each labelled by kind.
+permalink: /open-source/
+extra_js: /assets/js/open-source.js
+---
+<h1>open source<span class="accent">.</span></h1>
+<p class="lede">contributions to other people's repositories, labelled by kind — merged work first.</p>
+
+{% assign merged = site.data.contributions | where: "kind", "merged_pr" | sort: "date" | reverse %}
+{% assign commits = site.data.contributions | where: "kind", "direct_commit" | sort: "date" | reverse %}
+{% assign closed = site.data.contributions | where: "kind", "closed_pr" | sort: "date" | reverse %}
+{% assign repos = site.data.contributions | map: "repo" | uniq %}
+
+<ul class="stats" aria-label="Contribution summary">
+  <li><strong id="stat-merged">{{ merged.size }}</strong> merged prs</li>
+  <li><strong>{{ commits.size }}</strong> direct commits</li>
+  <li><strong>{{ closed.size }}</strong> closed prs</li>
+  <li><strong>{{ repos.size }}</strong> repositories</li>
+</ul>
+<p class="live-note" id="live-note" hidden></p>
+
+<section aria-labelledby="merged-heading">
+  <h2 id="merged-heading">merged pull requests</h2>
+  <ul class="contrib-list" id="merged-pr-list">
+    {% for c in merged %}
+    <li data-contribution-url="{{ c.url }}">
+      <span class="contrib-repo">{{ c.repo }}</span>
+      <a href="{{ c.url }}">{{ c.label }} {{ c.title }}</a>
+      <time datetime="{{ c.date | date_to_xmlschema }}">{{ c.date | date: "%d %b %Y" }}</time>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section aria-labelledby="commits-heading">
+  <h2 id="commits-heading">direct commits</h2>
+  <ul class="contrib-list">
+    {% for c in commits %}
+    <li data-contribution-url="{{ c.url }}">
+      <span class="contrib-repo">{{ c.repo }}</span>
+      <a href="{{ c.url }}">{{ c.label }} {{ c.title }}</a>
+      <time datetime="{{ c.date | date_to_xmlschema }}">{{ c.date | date: "%d %b %Y" }}</time>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section aria-labelledby="closed-heading">
+  <h2 id="closed-heading">closed pull requests</h2>
+  <p class="section-note">closed without merging — listed for honesty, not counted as merged work.</p>
+  <ul class="contrib-list">
+    {% for c in closed %}
+    <li data-contribution-url="{{ c.url }}">
+      <span class="contrib-repo">{{ c.repo }}</span>
+      <a href="{{ c.url }}">{{ c.label }} {{ c.title }}</a>
+      <time datetime="{{ c.date | date_to_xmlschema }}">{{ c.date | date: "%d %b %Y" }}</time>
+    </li>
+    {% endfor %}
+  </ul>
+</section>

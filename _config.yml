@@ -1,0 +1,20 @@
+title: Hassan Amiri
+description: Backend engineer and Computer Science student at KWASU, building Courstella and learning systems from scratch.
+url: "https://hassanamirii.github.io"
+baseurl: ""
+permalink: /blog/:title/
+markdown: kramdown
+timezone: Africa/Lagos
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

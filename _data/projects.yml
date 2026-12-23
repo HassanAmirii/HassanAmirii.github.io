@@ -1,0 +1,70 @@
+# Projects shown on /projects/. Featured project renders as the wide card.
+- name: courstella
+  featured: true
+  status: live
+  description: >-
+    A CBT and exam-prep platform for KWASU students: practice past questions
+    from your own school and department, take timed tests, get scored
+    feedback — with an admin workflow for generating, reviewing and
+    publishing questions.
+  tech: [React, TypeScript, Node.js, Express, MongoDB, JWT, Cloudflare R2, Paystack]
+  links:
+    - label: live site
+      url: https://www.courstella.com
+
+- name: kora
+  status: in progress
+  description: >-
+    A small programming language and compiler built from scratch in Go, to
+    learn how source code becomes a running program — from lexing and parsing
+    through to execution.
+  tech: [Go, lexer, parser, AST, interpreter]
+  links:
+    - label: code
+      url: https://github.com/HassanAmirii/kora
+
+- name: voicebox_api
+  description: >-
+    Express + MongoDB backend for anonymous incident reports and admin
+    moderation.
+  tech: [Node.js, Express, MongoDB]
+  links:
+    - label: code
+      url: https://github.com/HassanAmirii/voicebox_api
+
+- name: caching_proxy
+  description: >-
+    A CLI tool that forwards requests to an origin URL and caches the
+    response; repeat requests are served from cache.
+  tech: [JavaScript, CLI, HTTP caching]
+  links:
+    - label: code
+      url: https://github.com/HassanAmirii/caching_proxy
+
+- name: url shortener api
+  description: >-
+    A REST API that turns long URLs into unique 7-character short codes,
+    redirects visitors to the original link, and tracks how many times each
+    short link is accessed.
+  tech: [Node.js, Express, MongoDB, Mongoose]
+  links:
+    - label: code
+      url: https://github.com/HassanAmirii/url-shortner
+
+- name: github user cli
+  description: >-
+    A command-line tool that fetches and displays any GitHub user's recent
+    activity right from your terminal.
+  tech: [Node.js, GitHub API, minimist]
+  links:
+    - label: code
+      url: https://github.com/HassanAmirii/get-github-user-activity-
+
+- name: youtube clone
+  description: >-
+    A YouTube clone built with HTML and CSS while revisiting front-end
+    basics, with practice files and foundational experiments.
+  tech: [HTML, CSS]
+  links:
+    - label: code
+      url: https://github.com/HassanAmirii/Youtube-clone-

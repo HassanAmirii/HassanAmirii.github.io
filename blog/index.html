@@ -1,0 +1,31 @@
+---
+layout: default
+title: blog
+description: Writing by Hassan Amiri — backend, systems, and building from scratch.
+permalink: /blog/
+---
+<h1>blog<span class="accent">.</span></h1>
+<p class="lede">some things i've written. posts marked ↗ live elsewhere; the rest live here.</p>
+
+{% if site.posts.size > 0 %}
+<ul class="post-list">
+  {% for post in site.posts %}
+  <li class="post-item">
+    <div class="post-item-main">
+      {% if post.external_url %}
+      <a class="post-title" href="{{ post.external_url }}">{{ post.title }} <span aria-hidden="true">↗</span></a>
+      {% else %}
+      <a class="post-title" href="{{ post.url | relative_url }}">{{ post.title }}</a>
+      {% endif %}
+      {% if post.description %}<p class="post-summary">{{ post.description }}</p>{% endif %}
+    </div>
+    <p class="post-meta">
+      <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%d %b %Y" }}</time>
+      {% if post.source %}<span class="post-source">on {{ post.source }}</span>{% endif %}
+    </p>
+  </li>
+  {% endfor %}
+</ul>
+{% else %}
+<p class="empty-state">nothing here yet — first post is on its way.</p>
+{% endif %}
