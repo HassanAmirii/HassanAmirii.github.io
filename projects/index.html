@@ -1,0 +1,42 @@
+---
+layout: default
+title: projects
+description: Projects by Hassan Amiri — Courstella, kora, and selected backend builds.
+permalink: /projects/
+wide: true
+---
+<h1>projects<span class="accent">.</span></h1>
+<p class="lede">things i've built and am building — fewer, stronger, finished where it counts.</p>
+
+{% assign featured = site.data.projects | where: "featured", true %}
+{% for project in featured %}
+<article class="card card--featured">
+  <p class="card-label">featured build{% if project.status %} · {{ project.status }}{% endif %}</p>
+  <h2>{{ project.name }}</h2>
+  <p>{{ project.description }}</p>
+  <ul class="pills pills--small" aria-label="Technologies">
+    {% for tech in project.tech %}<li>{{ tech }}</li>{% endfor %}
+  </ul>
+  <p class="card-links">
+    {% for link in project.links %}<a href="{{ link.url }}">{{ link.label }} ↗</a>{% endfor %}
+  </p>
+</article>
+{% endfor %}
+
+<div class="card-grid">
+  {% assign rest = site.data.projects | where_exp: "p", "p.featured != true" %}
+  {% for project in rest %}
+  <article class="card">
+    <h2>{{ project.name }}{% if project.status %} <span class="card-status">({{ project.status }})</span>{% endif %}</h2>
+    <p>{{ project.description }}</p>
+    <ul class="pills pills--small" aria-label="Technologies">
+      {% for tech in project.tech %}<li>{{ tech }}</li>{% endfor %}
+    </ul>
+    <p class="card-links">
+      {% for link in project.links %}<a href="{{ link.url }}">{{ link.label }} ↗</a>{% endfor %}
+    </p>
+  </article>
+  {% endfor %}
+</div>
+
+<p class="more-link">more on <a href="https://github.com/HassanAmirii">github ↗</a></p>

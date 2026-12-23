@@ -1,0 +1,41 @@
+# Verified open-source contributions by HassanAmirii.
+# Each entry is labelled by its real kind:
+#   merged_pr    - pull request that was merged
+#   closed_pr    - pull request closed without merging
+#   direct_commit - commit pushed directly to the repository
+# The /open-source/ page also checks the GitHub API in the browser and adds
+# any newer merged PRs it finds; this file is the verified static fallback.
+- kind: merged_pr
+  repo: wespreadjam/jam-discord-bot
+  label: "#4"
+  title: "feat: add /joined slash command"
+  date: 2026-02-20
+  url: https://github.com/wespreadjam/jam-discord-bot/pull/4
+
+- kind: merged_pr
+  repo: wespreadjam/jam-discord-bot
+  label: "#1"
+  title: "Fix typo in bot.py comments"
+  date: 2026-02-17
+  url: https://github.com/wespreadjam/jam-discord-bot/pull/1
+
+- kind: direct_commit
+  repo: Atinuda-Labs/IdeaBox_Back-end
+  label: 852c83f
+  title: "change the frontend url in cors"
+  date: 2026-03-17
+  url: https://github.com/Atinuda-Labs/IdeaBox_Back-end/commit/852c83f0ebda4990734fadb8c12ae2be7b300891
+
+- kind: direct_commit
+  repo: Atinuda-Labs/IdeaBox_Back-end
+  label: 83de5fd
+  title: "feat: add environment-based CORS configuration"
+  date: 2026-03-13
+  url: https://github.com/Atinuda-Labs/IdeaBox_Back-end/commit/83de5fd9e63909eed1145f6bcf8c70a1b723b136
+
+- kind: closed_pr
+  repo: Atinuda-Labs/IdeaBox_Back-end
+  label: "#1"
+  title: "feat: add email allowlist for internal signup"
+  date: 2026-03-12
+  url: https://github.com/Atinuda-Labs/IdeaBox_Back-end/pull/1

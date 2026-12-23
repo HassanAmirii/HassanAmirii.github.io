@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ page.title }} | {{ site.title }}</title>
+  <link rel="canonical" href="{{ page.external_url }}">
+  <meta http-equiv="refresh" content="0; url={{ page.external_url }}">
+  <link rel="icon" type="image/jpeg" href="{{ '/images/ppic2.jpg' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+</head>
+<body>
+  <main class="page">
+    <h1>{{ page.title }}</h1>
+    <p>This post lives on {{ page.source | default: "another site" }}.
+       Redirecting to <a href="{{ page.external_url }}">{{ page.external_url }}</a>…</p>
+  </main>
+  <script>window.location.replace({{ page.external_url | jsonify }});</script>
+</body>
+</html>
