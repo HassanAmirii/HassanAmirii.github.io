@@ -347,3 +347,44 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .highlight .mi, .highlight .mf, .highlight .m { color: #f0a35e; }
 .highlight .nt { color: #82aaff; }
 .highlight .na { color: var(--amber); }
+
+/* Theme toggle + light theme (warm cream, after ayoseed.vercel.app) */
+.theme-toggle {
+  font: inherit;
+  font-size: 0.95rem;
+  color: var(--muted);
+  background: none;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  padding: 0.05rem 0.8rem;
+  cursor: pointer;
+}
+.theme-toggle:hover { color: var(--text); border-color: var(--accent-dim); }
+.theme-toggle:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+body, .card, .post-body pre, .post-body code { transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease; }
+@media (prefers-reduced-motion: reduce) {
+  body, .card, .post-body pre, .post-body code { transition: none; }
+}
+
+:root[data-theme="light"] {
+  --bg: #faf7f0;
+  --panel: #f1ebdf;
+  --border: #ddd3bf;
+  --text: #26241f;
+  --muted: #5f5a4e;
+  --accent: #2e7d46;
+  --accent-dim: #7fae8b;
+  --amber: #9a6a14;
+}
+:root[data-theme="light"] .card:hover { box-shadow: 0 0 24px rgba(46, 125, 70, 0.15); }
+:root[data-theme="light"] .highlight .k,
+:root[data-theme="light"] .highlight .kd,
+:root[data-theme="light"] .highlight .kn,
+:root[data-theme="light"] .highlight .kr { color: #7b2d8b; }
+:root[data-theme="light"] .highlight .c,
+:root[data-theme="light"] .highlight .c1,
+:root[data-theme="light"] .highlight .cm { color: #8a8474; }
+:root[data-theme="light"] .highlight .mi,
+:root[data-theme="light"] .highlight .mf,
+:root[data-theme="light"] .highlight .m { color: #b35c12; }
+:root[data-theme="light"] .highlight .nt { color: #2456a6; }
