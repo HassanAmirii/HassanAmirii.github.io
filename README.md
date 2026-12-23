@@ -55,3 +55,15 @@ jekyll serve
 ```
 
 Then open http://localhost:4000.
+
+## Images and GIFs in posts
+
+Standard Markdown works, and media scales to the column width on mobile:
+
+```md
+![alt text](/assets/images/my-diagram.png)
+![demo](/assets/images/demo.gif)
+```
+
+Put image/GIF files in `assets/images/` in this repo, or link an external
+image URL the same way. Captions: wrap in a figure if you want one.
