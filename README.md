@@ -1,6 +1,6 @@
 # hassan2bit.github.io
 
-Hassan Amiri's portfolio, projects, blog and open-source contributions.
+hassan2bit's portfolio, projects, blog and open-source contributions.
 Plain Jekyll — GitHub Pages builds and deploys it automatically on push.
 No CMS, no database, no build step to run by hand.
 
