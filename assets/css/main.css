@@ -378,3 +378,4 @@ html, body { max-width: 100%; overflow-x: hidden; }
 .hm-3 { background: #46b364; }
 .hm-4 { background: #93d99a; }
 .heatmap-legend { color: var(--muted); font-size: 0.75rem; display: flex; align-items: center; gap: 4px; justify-content: flex-end; margin: 0.35rem 0 0; }
+.hm-skeleton { opacity: 0.55; }
