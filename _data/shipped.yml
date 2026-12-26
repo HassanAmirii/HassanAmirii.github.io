@@ -7,8 +7,8 @@
   chips: [courstella, email]
 - date: 2026-12-26
   tag: fixed
-  title: "admin scope leak"
-  desc: "100l arenas no longer show inside the 200l workspace"
+  title: "admin workspace scoping fix"
+  desc: "each level now sees only its own workspace"
   chips: [courstella, admin]
 - date: 2026-12-25
   tag: shipped
