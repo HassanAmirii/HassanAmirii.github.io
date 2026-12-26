@@ -8,7 +8,7 @@
   <meta name="author" content="hassan2bit">
   <meta name="theme-color" content="#0e100f">
   <link rel="icon" type="image/svg+xml" href="{{ '/images/profile.svg' | relative_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
 </head>
 <body>
   <a class="skip-link" href="#main">skip to content</a>
@@ -25,6 +25,6 @@
     {{ content }}
   </main>
 
-  {% if page.extra_js %}<script src="{{ page.extra_js | relative_url }}" defer></script>{% endif %}
+  {% if page.extra_js %}<script src="{{ page.extra_js | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>{% endif %}
 </body>
 </html>
