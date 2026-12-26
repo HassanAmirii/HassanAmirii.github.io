@@ -2,6 +2,7 @@
 layout: default
 description: hassan2bit — backend engineer and Computer Science student at KWASU, building Courstella and learning systems from scratch.
 permalink: /
+extra_js: /assets/js/shipped.js
 ---
 <section class="intro">
   <div class="intro-head">
@@ -23,6 +24,32 @@ permalink: /
     <p>Right now I'm rebuilding my fundamentals <strong>from scratch</strong> — building <a href="https://github.com/hassan2bit/kora"><strong>kora</strong></a>, a small programming language and compiler in Go.</p>
     <p>200-level CS student, chess 1600+, and I write about what I'm learning.</p>
   </div>
+
+  <section class="shipped" aria-label="Shipped lately">
+    <div class="shipped-head">
+      <h2>shipped lately</h2>
+      <span class="shipped-hint">scroll ↓</span>
+    </div>
+    <div class="shipped-feed" id="shipped-feed">
+      {% assign days = site.data.shipped | group_by: "date" %}
+      {% for day in days %}
+      <p class="shipped-day">{{ day.name | date: "%b %d, %Y" | upcase }}</p>
+      <div class="shipped-row">
+        <div class="shipped-rail" aria-hidden="true"><span class="shipped-dot"></span><span class="shipped-line"></span></div>
+        <div class="shipped-cards">
+          {% for item in day.items %}
+          <article class="shipped-card">
+            <p class="shipped-title"><span class="shipped-tag">{{ item.tag }}</span> {{ item.title }}</p>
+            {% if item.desc %}<p class="shipped-desc">{{ item.desc }}</p>{% endif %}
+            {% if item.chips %}<p class="shipped-chips">{% for chip in item.chips %}<span>{{ chip }}</span>{% endfor %}</p>{% endif %}
+            {% if item.url %}<a class="shipped-ref" href="{{ item.url }}">↗ reference</a>{% endif %}
+          </article>
+          {% endfor %}
+        </div>
+      </div>
+      {% endfor %}
+    </div>
+  </section>
 
   <p class="availability">
     <span class="status-dot" aria-hidden="true"></span>

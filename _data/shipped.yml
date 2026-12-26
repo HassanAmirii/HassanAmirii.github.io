@@ -1,0 +1,28 @@
+# Auto-published ship log. Private-repo entries are appended by GitHub
+# Actions in those repos (commit titles only). Newest first.
+- date: 2026-12-26
+  tag: shipped
+  title: "clash tuesday: i'm-going rsvp with live count"
+  desc: "reminder mail goes to rsvps first, then active students"
+  chips: [courstella, email]
+- date: 2026-12-26
+  tag: fixed
+  title: "admin scope leak"
+  desc: "100l arenas no longer show inside the 200l workspace"
+  chips: [courstella, admin]
+- date: 2026-12-25
+  tag: shipped
+  title: "partner dashboard + discount codes"
+  desc: "department-scoped sales view for collaborators"
+  chips: [courstella, payments]
+- date: 2026-12-25
+  tag: shipped
+  title: "admin import: paste questions as json"
+  desc: "mcq and written questions, with a sample test before publishing"
+  chips: [courstella, admin]
+- date: 2026-12-23
+  tag: shipped
+  title: "this portfolio: blog, projects, open-source tab"
+  desc: "all 11 bear posts moved on-site"
+  chips: [portfolio, jekyll]
+  url: "https://github.com/hassan2bit/hassan2bit.github.io"

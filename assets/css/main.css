@@ -363,3 +363,53 @@ html, body { max-width: 100%; overflow-x: hidden; }
 }
 .social-icons a { color: var(--text); display: inline-flex; }
 .social-icons a:hover { color: var(--accent); text-decoration: none; }
+
+/* Shipped lately timeline */
+.shipped { margin-top: 2.25rem; }
+.shipped-head { display: flex; justify-content: space-between; align-items: baseline; }
+.shipped-head h2 { margin: 0; font-size: 1rem; letter-spacing: 0.08em; }
+.shipped-hint { color: var(--muted); font-size: 0.8rem; }
+.shipped-feed {
+  max-height: 340px;
+  overflow-y: auto;
+  padding-right: 0.4rem;
+  scrollbar-width: thin;
+  -webkit-overflow-scrolling: touch;
+  mask-image: linear-gradient(#000 90%, transparent);
+  -webkit-mask-image: linear-gradient(#000 90%, transparent);
+}
+.shipped-day { color: var(--muted); font-size: 0.75rem; letter-spacing: 0.18em; margin: 1.1rem 0 0.5rem; }
+.shipped-row { display: grid; grid-template-columns: 18px 1fr; gap: 0.6rem; }
+.shipped-rail { display: flex; flex-direction: column; align-items: center; }
+.shipped-dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); margin-top: 1.1rem; flex: none; }
+.shipped-line { width: 1px; flex: 1; background: var(--border); }
+.shipped-card {
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0.85rem 1rem;
+  margin-bottom: 0.6rem;
+  overflow-wrap: break-word;
+}
+.shipped-title { margin: 0; font-weight: 700; }
+.shipped-tag {
+  display: inline-block;
+  background: #213d27;
+  color: var(--accent);
+  border-radius: 999px;
+  padding: 0.05rem 0.65rem;
+  font-size: 0.78rem;
+  font-weight: 400;
+  margin-right: 0.4rem;
+}
+.shipped-desc { color: var(--muted); margin: 0.45rem 0 0; font-size: 0.92rem; }
+.shipped-chips { margin: 0.6rem 0 0; }
+.shipped-chips span {
+  border: 1px solid var(--border);
+  color: var(--muted);
+  border-radius: 7px;
+  padding: 0.05rem 0.55rem;
+  font-size: 0.78rem;
+  margin-right: 0.4rem;
+}
+.shipped-ref { display: inline-block; margin-top: 0.6rem; font-size: 0.88rem; }
